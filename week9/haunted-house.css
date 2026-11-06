@@ -1,11 +1,5 @@
 body {
-    background-image: ;
-    background-size: ;
-    background-repeat: ;
-    background-position: ;
-    background-color: black;
-}
-
-iframe{
-    
+    background-image: https://assets.iflscience.com/assets/articleNo/76571/aImg/79869/graveyard-vs-cemetery-meta.png("1"), https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEK5Zbica4rPe83Oz7550pXlf-13IUVJ_gYlpCREkfuW3CHUsDeuFXh9s&s=10("2");
+    background-size: cover;
+    background-repeat: repeat;
 }
