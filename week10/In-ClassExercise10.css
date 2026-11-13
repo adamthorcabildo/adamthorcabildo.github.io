@@ -1,0 +1,44 @@
+body{
+    font-size: 14px;
+    background-color: azure;
+}
+
+.jewelry, .sapphire{
+    display: none;
+}
+
+.ruby{
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+@media all and (max-width: 600px) {
+    body{
+        font-size: 24px;
+        background-color: beige;
+    }
+    .jewelry{
+        display: block;
+        width: 100vw;
+        height: 100vh;
+    }
+    .ruby{
+        display: none;
+    }
+}
+
+@media all and (min-width: 1200px){
+    body{
+        font-size: 32px;
+        background-color: lightgreen;
+    }
+    .sapphire{
+        display: block;
+        width: 100vw;
+        height: 100vh;
+    }
+    .ruby{
+        display: none;
+    }
+}
