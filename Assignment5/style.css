@@ -27,12 +27,13 @@ body{
 }
 
 div.cards{
+    display: inline;
     margin: 40px;
     border: 8px solid red;
     padding: 20px; 
     background: yellow;
 }
 
-div.image{
-    
+div.cardList{
+    margin: 120px;
 }
