@@ -1,7 +1,7 @@
 body{
     margin: 0;
-    background-color: lavender;
-    color: blueviolet;
+    background-color: red;
+    color: white;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -10,7 +10,7 @@ body{
 }
 
 .site-header{
-    background: goldenrod;
+    background: red;
 }
 
 .container{
@@ -30,7 +30,7 @@ div.cards{
     margin: 40px;
     border: 8px solid red;
     padding: 20px; 
-    background: yellow;
+    background: whitesmoke;
 }
 
 div.image{
